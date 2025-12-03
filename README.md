@@ -186,5 +186,7 @@ https://daymat138.vercel.app
 ---
 
 ## 🎬 Demo Video
-[Click here to watch the full demo]([./public/demo-video.mp4](https://drive.google.com/file/d/1XCS545KbehL91cqPH0KZ6JxE4MujyIls/view?usp=drive_link))
+
+[▶️ **Watch Demo Video on Google Drive**](https://drive.google.com/file/d/1XCS545KbehL91cqPH0KZ6JxE4MujyIls/view?usp=drive_link)
+
 
